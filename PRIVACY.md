@@ -6,4 +6,4 @@ Alexa sends the skill the request needed to respond, such as the chosen
 pitch and technical identifiers. The skill does not save these in a database.
 Our hosting provider may keep technical server logs, including error details.
 
-Contact: your-email@example.com
+Contact: sri.datta87@gmail.com
