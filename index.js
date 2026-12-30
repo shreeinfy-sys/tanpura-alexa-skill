@@ -68,6 +68,7 @@ const FallbackHandler = {
 };
 
 const skill = Alexa.SkillBuilders.custom()
+  .withSkillId(process.env.ALEXA_SKILL_ID)
   .addRequestHandlers(
     LaunchHandler,
     PlayTanpuraHandler,
