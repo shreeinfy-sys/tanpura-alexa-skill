@@ -1,0 +1,217 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "tanpura",
+      "intents": [
+        {
+          "name": "PlayTanpuraIntent",
+          "slots": [
+            {
+              "name": "pitch",
+              "type": "PITCH"
+            },
+            {
+              "name": "tuning",
+              "type": "TUNING"
+            }
+          ],
+          "samples": [
+            "{pitch}",
+            "play {pitch}",
+            "play in {pitch}",
+            "play tanpura in {pitch}",
+            "change pitch to {pitch}",
+            "change the pitch to {pitch}",
+            "play {pitch} with {tuning}",
+            "play {pitch} with {tuning} tuning",
+            "play tanpura in {pitch} with {tuning} tuning",
+            "use {tuning} tuning",
+            "change to {tuning} tuning",
+            "play tanpura",
+            "start"
+          ]
+        },
+        {
+          "name": "AMAZON.PauseIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.ResumeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        }
+      ],
+      "types": [
+        {
+          "name": "PITCH",
+          "values": [
+            {
+              "id": "c",
+              "name": {
+                "value": "C",
+                "synonyms": [
+                  "C."
+                ]
+              }
+            },
+            {
+              "id": "cs",
+              "name": {
+                "value": "C sharp",
+                "synonyms": [
+                  "C. sharp",
+                  "D flat",
+                  "C#"
+                ]
+              }
+            },
+            {
+              "id": "d",
+              "name": {
+                "value": "D",
+                "synonyms": [
+                  "D."
+                ]
+              }
+            },
+            {
+              "id": "ds",
+              "name": {
+                "value": "D sharp",
+                "synonyms": [
+                  "D. sharp",
+                  "E flat",
+                  "D#"
+                ]
+              }
+            },
+            {
+              "id": "e",
+              "name": {
+                "value": "E",
+                "synonyms": [
+                  "E."
+                ]
+              }
+            },
+            {
+              "id": "f",
+              "name": {
+                "value": "F",
+                "synonyms": [
+                  "F."
+                ]
+              }
+            },
+            {
+              "id": "fs",
+              "name": {
+                "value": "F sharp",
+                "synonyms": [
+                  "F. sharp",
+                  "G flat",
+                  "F#"
+                ]
+              }
+            },
+            {
+              "id": "g",
+              "name": {
+                "value": "G",
+                "synonyms": [
+                  "G."
+                ]
+              }
+            },
+            {
+              "id": "gs",
+              "name": {
+                "value": "G sharp",
+                "synonyms": [
+                  "G. sharp",
+                  "A flat",
+                  "G#"
+                ]
+              }
+            },
+            {
+              "id": "a",
+              "name": {
+                "value": "A",
+                "synonyms": [
+                  "A."
+                ]
+              }
+            },
+            {
+              "id": "as",
+              "name": {
+                "value": "A sharp",
+                "synonyms": [
+                  "A. sharp",
+                  "B flat",
+                  "A#"
+                ]
+              }
+            },
+            {
+              "id": "b",
+              "name": {
+                "value": "B",
+                "synonyms": [
+                  "B."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "TUNING",
+          "values": [
+            {
+              "id": "pa",
+              "name": {
+                "value": "Pa",
+                "synonyms": [
+                  "pancham",
+                  "panchama",
+                  "pa tuning"
+                ]
+              }
+            },
+            {
+              "id": "ma",
+              "name": {
+                "value": "Ma",
+                "synonyms": [
+                  "madhyam",
+                  "madhyama",
+                  "ma tuning"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
