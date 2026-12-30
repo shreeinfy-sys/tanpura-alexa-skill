@@ -75,7 +75,7 @@ const skill = Alexa.SkillBuilders.custom()
     HelpHandler,
     FallbackHandler
   )
-  .lambda();
+  .create();
 
 const adapter = new ExpressAdapter(skill, true, true);
 
